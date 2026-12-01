@@ -68,7 +68,7 @@
 }
 
 // Shop page: new wrapper paints an opaque base colour
-.shopContainer_XBXDcd {
+:is(.shopContainer_XBXDcd, [class^="shopContainer_"], [class^="shopWrapper_"], [class^="shop_"], [class*=" shop_"]) {
   background: hsl(from cv('shading.bg') h s l/calc(cv('shading.percent') * 0.4)) !important;
   --background-base-low: transparent;
   --background-base-lower: transparent;
@@ -82,4 +82,9 @@
   --background-base-lower: transparent;
   --background-base-lowest: transparent;
   --background-surface-high: transparent;
+}
+
+// Shop inner scrollers (hash changes often, match by prefix)
+:is([class^="shopScroll_"], [class*=" shopScroll_"], [class^="shopWrapper_"], .page_4Qm5zV, .pageWrapper_4Qm5zV) {
+  background: transparent !important;
 }
