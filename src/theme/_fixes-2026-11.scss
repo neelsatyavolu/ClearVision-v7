@@ -88,3 +88,9 @@
 :is([class^="shopScroll_"], [class*=" shopScroll_"], [class^="shopWrapper_"], .page_4Qm5zV, .pageWrapper_4Qm5zV) {
   background: transparent !important;
 }
+
+// Channel settings > Permissions: role/member sidebar
+.sidebar_TfLD5L,
+.sidebar_1d0xGU {
+  background: cv('shading.card') !important;
+}
